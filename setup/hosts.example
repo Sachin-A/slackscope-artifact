@@ -1,0 +1,11 @@
+kmaster  pc401.example.net  10.10.1.1
+knode1   pc402.example.net  10.10.1.2
+knode2   pc403.example.net  10.10.1.3
+knode3   pc404.example.net  10.10.1.4
+knode4   pc405.example.net  10.10.1.5
+knode5   pc406.example.net  10.10.1.6
+knode6   pc407.example.net  10.10.1.7
+knode7   pc408.example.net  10.10.1.8
+knode8   pc409.example.net  10.10.1.9
+knode9   pc410.example.net  10.10.1.10
+knode10  pc411.example.net  10.10.1.11

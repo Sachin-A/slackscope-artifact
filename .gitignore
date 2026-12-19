@@ -1,0 +1,9 @@
+/slackscope/
+harness/slackscope-eval.yaml
+work/
+results*/
+classifier_eval/out/
+plots/out/
+__pycache__/
+*.pyc
+setup/logs/

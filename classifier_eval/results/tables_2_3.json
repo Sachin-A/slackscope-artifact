@@ -1,0 +1,78 @@
+{
+ "spans": 26455,
+ "held_out_traces": 3700,
+ "training_traces": 1280,
+ "call_graphs": 20,
+ "accuracy": {
+  "child_set": 0.9019089019089019,
+  "child_set_ceiling": 0.9031185031185032,
+  "sibling_order_given_true_children": 0.9801171801171801,
+  "sibling_order_predicted_children": 0.8956718956718956,
+  "child_set_and_sibling_order": 0.8822906822906823,
+  "child_set_and_sibling_order_ceiling": 0.9031185031185032,
+  "template_top1": 0.5915327915327915,
+  "template_top1_ceiling": 0.6128520128520129,
+  "true_template_in_candidate_set": 0.9393687393687393,
+  "child_set_order_and_template": 0.5617085617085618
+ },
+ "slack_error_ms": {
+  "p50": 0.0,
+  "p95": 2.78125,
+  "p99": 6.40625
+ },
+ "slack_within_10pct_budget": 0.858023058023058,
+ "slack_overestimated_gt_10pct_budget": 0.11237951237951238,
+ "median_budget_ms": 13.5,
+ "by_depth": [
+  {
+   "depth": 0,
+   "spans": 3700,
+   "child_set": 0.6994594594594594,
+   "child_set_ceiling": 0.7008108108108108,
+   "sibling_order_given_true_children": 0.9005405405405406,
+   "template_top1": 0.5702702702702702,
+   "template_top1_ceiling": 0.6186486486486487,
+   "slack_within_10pct_budget": 0.7432432432432432
+  },
+  {
+   "depth": 1,
+   "spans": 7215,
+   "child_set": 0.9972279972279973,
+   "child_set_ceiling": 0.997920997920998,
+   "sibling_order_given_true_children": 0.9781011781011781,
+   "template_top1": 0.7003465003465004,
+   "template_top1_ceiling": 0.734996534996535,
+   "slack_within_10pct_budget": 0.8428274428274428
+  },
+  {
+   "depth": 2,
+   "spans": 9065,
+   "child_set": 0.8573634859349145,
+   "child_set_ceiling": 0.8584666298952013,
+   "sibling_order_given_true_children": 1.0,
+   "template_top1": 0.5442912300055157,
+   "template_top1_ceiling": 0.5673469387755102,
+   "slack_within_10pct_budget": 0.8971869829012686
+  },
+  {
+   "depth": 3,
+   "spans": 6290,
+   "child_set": 0.972972972972973,
+   "child_set_ceiling": 0.9748807631160572,
+   "sibling_order_given_true_children": 1.0,
+   "template_top1": 0.5352941176470588,
+   "template_top1_ceiling": 0.5422893481717012,
+   "slack_within_10pct_budget": 0.8823529411764706
+  },
+  {
+   "depth": 4,
+   "spans": 185,
+   "child_set": 1.0,
+   "child_set_ceiling": 1.0,
+   "sibling_order_given_true_children": 1.0,
+   "template_top1": 1.0,
+   "template_top1_ceiling": 1.0,
+   "slack_within_10pct_budget": 1.0
+  }
+ ]
+}

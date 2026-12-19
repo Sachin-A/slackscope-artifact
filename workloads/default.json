@@ -1,0 +1,12 @@
+{
+  "generator": "alibaba_v2",
+  "alpha": 1.5,
+  "base_rps": 90.36,
+  "burst_k": 0.1,
+  "class_mix": "generator",
+  "workloads": [
+    {"name": "ws67", "seed": 67},
+    {"name": "ws68", "seed": 68},
+    {"name": "ws69", "seed": 69}
+  ]
+}

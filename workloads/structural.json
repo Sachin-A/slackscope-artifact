@@ -1,0 +1,75 @@
+{
+  "variants": {
+    "default": [
+      {
+        "name": "depth-3",
+        "knobs": {
+          "depth": 3
+        }
+      },
+      {
+        "name": "depth-5",
+        "knobs": {
+          "depth": 5
+        }
+      },
+      {
+        "name": "mix-serial",
+        "label": "serial",
+        "knobs": {
+          "family_mix": "0.6/0.2/0.2"
+        }
+      },
+      {
+        "name": "mix-mixed",
+        "label": "mixed",
+        "knobs": {
+          "family_mix": "0.2/0.6/0.2"
+        }
+      },
+      {
+        "name": "mix-parallel",
+        "label": "parallel",
+        "knobs": {
+          "family_mix": "0.2/0.2/0.6"
+        }
+      },
+      {
+        "name": "slackable-0.6",
+        "knobs": {
+          "slackable_span_fraction": 0.6
+        }
+      },
+      {
+        "name": "slackable-0.9",
+        "knobs": {
+          "slackable_span_fraction": 0.9
+        }
+      },
+      {
+        "name": "slackable-1.0",
+        "knobs": {
+          "slackable_span_fraction": 1.0
+        }
+      },
+      {
+        "name": "contrast-0.05",
+        "knobs": {
+          "slack_contrast_ratio": 0.05
+        }
+      },
+      {
+        "name": "contrast-0.25",
+        "knobs": {
+          "slack_contrast_ratio": 0.25
+        }
+      },
+      {
+        "name": "contrast-0.4",
+        "knobs": {
+          "slack_contrast_ratio": 0.4
+        }
+      }
+    ]
+  }
+}
